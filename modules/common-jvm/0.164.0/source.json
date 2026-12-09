@@ -1,0 +1,9 @@
+{
+    "url": "https://github.com/world-federation-of-advertisers/common-jvm/archive/refs/tags/v0.164.0.tar.gz",
+    "integrity": "sha256-Bw7B4OP7UI/VvQAJq32NXmH5Fs32XwmJaxIJrjGpelY=",
+    "strip_prefix": "common-jvm-0.164.0",
+    "patch_strip": 0,
+    "patches": {
+        "module_dot_bazel.patch": "sha256-6vpNIysvR5aH8HW52+LgKUs/VP5U0WuNbdFDyUKEkgE="
+    }
+}
