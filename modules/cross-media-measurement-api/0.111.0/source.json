@@ -1,0 +1,9 @@
+{
+    "url": "https://github.com/world-federation-of-advertisers/cross-media-measurement-api/archive/refs/tags/v0.111.0.tar.gz",
+    "integrity": "sha256-QdtygXerqXeQIKqzWmgGv2SJf5psZru2COEnWeo8Ghw=",
+    "strip_prefix": "cross-media-measurement-api-0.111.0",
+    "patch_strip": 0,
+    "patches": {
+        "module_dot_bazel.patch": "sha256-ZRdvkV0FkI2drMb0xCtwgWagvTc+YqlhPtQ+h9bXWu0="
+    }
+}
